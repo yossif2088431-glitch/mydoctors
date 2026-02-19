@@ -1,0 +1,59 @@
+/* خلفية متدرجة متحركة */
+.signup-bg {
+  background: linear-gradient(-45deg, #4facfe, #00f2fe, #43e97b, #38f9d7);
+  background-size: 400% 400%;
+  animation: gradientBG 12s ease infinite;
+}
+
+/* الكارد */
+.signup-card {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 15px;
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.95);
+  animation: transitionIn-Y-bottom 1.2s ease-in-out;
+}
+
+/* عنوان متدرج */
+.text-gradient {
+  background: linear-gradient(45deg, #4facfe, #00f2fe);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Input */
+.input-text {
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  padding: 10px;
+  transition: all 0.3s;
+}
+.input-text:focus {
+  border-color: #0A76D8;
+  box-shadow: 0 0 8px rgba(10, 118, 216, 0.2);
+}
+
+/* Buttons */
+.btn {
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+.btn-primary {
+  background: linear-gradient(135deg, #0A76D8, #38f9d7);
+  color: #fff;
+}
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(10,118,216,0.3);
+}
+.btn-secondary {
+  background: #D8EBFA;
+  color: #0A76D8;
+}
+.btn-secondary:hover {
+  background: #0A76D8;
+  color: #fff;
+}
